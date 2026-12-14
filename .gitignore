@@ -1,0 +1,14 @@
+/target/
+.env
+*.log
+*.tmp
+
+# Local development data
+.sovereign/
+*.db
+*.db-shm
+*.db-wal
+
+# Editor files
+.vscode/
+.idea/
