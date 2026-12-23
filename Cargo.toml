@@ -1,12 +1,23 @@
-[package]
-name = "sovereign"
-version = "0.1.0"
-edition = "2024"
-
-[dependencies]
-
-
-
 [workspace]
 resolver = "3"
-members = []
+members = ["crates/sovereign-blockchain",
+    "crates/sovereign-identity"
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+
+[workspace.dependencies]
+argon2 = "0.6.0"
+chacha20poly1305 = "0.11.0"
+getrandom = "0.4.4"
+minicbor = "2.3.1"
+ml-dsa = "0.1.3"
+ml-kem = "0.3.8"
+zeroize = "1.9.2"
+thiserror = "2.0.21"
+hkdf = "0.13"
+hmac = "0.13"
+sha3 = "0.11"
